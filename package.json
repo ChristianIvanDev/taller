@@ -1,0 +1,23 @@
+{
+  "name": "taller",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@fontsource-variable/familjen-grotesk": "^5.3.1",
+    "@sveltejs/ts-content-mapper": "^0.2.2",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
+    "mysql-memory-server": "^1.18.0",
+    "pyodide": "^314.0.8",
+    "svelte": "^5.63.0",
+    "svelte-check": "^4.8.2",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  },
+  "scripts": {
+    "tipos": "svelte-check --fail-on-warnings",
+    "sitio": "vite build",
+    "demo": "vite build --mode demo"
+  }
+}
